@@ -63,7 +63,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # Load local logo
-logo = Image.open("akbank_logo.png")
+logo = Image.open("ito-logo-social-media.png")
 
 # Header section with local image
 col1, col2 = st.columns([1, 2.5])
