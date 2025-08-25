@@ -1,28 +1,6 @@
 # We are creating a Streamlit application for Akbank's Bank Analysis Platform.
 # Import necessary libraries.
 import streamlit as st
-import pandas as pd
-import numpy as np
-from PIL import Image
-import plotly.express as px
-from fpdf import FPDF
-from io import BytesIO
-import base64
-import unicodedata
-import os
-from markdown2 import markdown
-from bs4 import BeautifulSoup
-import tempfile
-import pydeck as pdk
-import joblib
-from sklearn.preprocessing import LabelEncoder , StandardScaler
-import seaborn as sns
-from sklearn.cluster import KMeans
-from sklearn.decomposition import PCA
-import matplotlib.pyplot as plt
-
-
-
 
 
 # Set the page title, layout and other configurations.
@@ -71,7 +49,7 @@ with col1:
     st.image(logo, width=8000)
 with col2:
     st.markdown(
-        "<h1 style='color: red; margin-top: 20px;'>Banka Analiz Platformu</h1>",
+        "<h1 style='color: navy; margin-top: 20px;'>Stratejik Araştırma Platformu</h1>",
         unsafe_allow_html=True
     )
 
