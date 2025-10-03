@@ -1,0 +1,9 @@
+Metric,Value
+AIC,1114.33
+BIC,1124.85
+Log-Likelihood,-554.17
+AR(1) Coefficient,0.3441 (p<0.001)
+MA(1) Coefficient,0.2960 (p=0.003)
+Residual Diagnostics (Ljung-Box p),0.95
+Normality of Residuals (JB p),0.00
+Heteroskedasticity (H-test p),0.00
